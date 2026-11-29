@@ -1900,6 +1900,1436 @@
           }
         }
       }
+    },
+    "Action": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动作"
+          }
+        }
+      }
+    },
+    "Adventure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "冒险"
+          }
+        }
+      }
+    },
+    "Comedy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜剧"
+          }
+        }
+      }
+    },
+    "Crime": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "犯罪"
+          }
+        }
+      }
+    },
+    "Drama": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剧情"
+          }
+        }
+      }
+    },
+    "Family": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "家庭"
+          }
+        }
+      }
+    },
+    "Fantasy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "奇幻"
+          }
+        }
+      }
+    },
+    "History": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "历史"
+          }
+        }
+      }
+    },
+    "Horror": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恐怖"
+          }
+        }
+      }
+    },
+    "Kids": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "少儿"
+          }
+        }
+      }
+    },
+    "Music": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音乐"
+          }
+        }
+      }
+    },
+    "Mystery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "悬疑"
+          }
+        }
+      }
+    },
+    "Reality": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真人秀"
+          }
+        }
+      }
+    },
+    "Romance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "爱情"
+          }
+        }
+      }
+    },
+    "Sci-Fi": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "科幻"
+          }
+        }
+      }
+    },
+    "Thrillers": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "惊悚"
+          }
+        }
+      }
+    },
+    "War": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "战争"
+          }
+        }
+      }
+    },
+    "Westerns": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西部"
+          }
+        }
+      }
+    },
+    "Popular Action": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门动作"
+          }
+        }
+      }
+    },
+    "Popular Adventure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门冒险"
+          }
+        }
+      }
+    },
+    "Popular Animation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门动画"
+          }
+        }
+      }
+    },
+    "Popular Comedy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门喜剧"
+          }
+        }
+      }
+    },
+    "Popular Crime": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门犯罪"
+          }
+        }
+      }
+    },
+    "Popular Documentaries": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门纪录片"
+          }
+        }
+      }
+    },
+    "Popular Drama": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门剧情"
+          }
+        }
+      }
+    },
+    "Popular Family": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门家庭"
+          }
+        }
+      }
+    },
+    "Popular Fantasy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门奇幻"
+          }
+        }
+      }
+    },
+    "Popular History": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门历史"
+          }
+        }
+      }
+    },
+    "Popular Horror": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门恐怖"
+          }
+        }
+      }
+    },
+    "Popular Kids": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门少儿"
+          }
+        }
+      }
+    },
+    "Popular Music": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门音乐"
+          }
+        }
+      }
+    },
+    "Popular Mystery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门悬疑"
+          }
+        }
+      }
+    },
+    "Popular Reality": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门真人秀"
+          }
+        }
+      }
+    },
+    "Popular Romance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门爱情"
+          }
+        }
+      }
+    },
+    "Popular Sci-Fi": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门科幻"
+          }
+        }
+      }
+    },
+    "Popular Thrillers": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门惊悚"
+          }
+        }
+      }
+    },
+    "Popular War": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门战争"
+          }
+        }
+      }
+    },
+    "Popular Westerns": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门西部"
+          }
+        }
+      }
+    },
+    "New Action": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新动作片"
+          }
+        }
+      }
+    },
+    "New Adventure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新冒险片"
+          }
+        }
+      }
+    },
+    "New Animation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新动画"
+          }
+        }
+      }
+    },
+    "New Comedy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新喜剧"
+          }
+        }
+      }
+    },
+    "New Crime": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新犯罪片"
+          }
+        }
+      }
+    },
+    "New Documentaries": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新纪录片"
+          }
+        }
+      }
+    },
+    "New Drama": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新剧情片"
+          }
+        }
+      }
+    },
+    "New Family": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新家庭片"
+          }
+        }
+      }
+    },
+    "New Fantasy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新奇幻片"
+          }
+        }
+      }
+    },
+    "New History": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新历史片"
+          }
+        }
+      }
+    },
+    "New Horror": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新恐怖片"
+          }
+        }
+      }
+    },
+    "New Kids": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新少儿内容"
+          }
+        }
+      }
+    },
+    "New Music": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新音乐片"
+          }
+        }
+      }
+    },
+    "New Mystery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新悬疑片"
+          }
+        }
+      }
+    },
+    "New Reality": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新真人秀"
+          }
+        }
+      }
+    },
+    "New Romance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新爱情片"
+          }
+        }
+      }
+    },
+    "New Sci-Fi": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新科幻片"
+          }
+        }
+      }
+    },
+    "New Thrillers": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新惊悚片"
+          }
+        }
+      }
+    },
+    "New War": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新战争片"
+          }
+        }
+      }
+    },
+    "New Westerns": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新西部片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Action": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑动作片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Adventure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑冒险片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Animation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑动画"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Comedy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑喜剧"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Crime": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑犯罪片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Documentaries": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑纪录片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Drama": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑剧情片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Family": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑家庭片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Fantasy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑奇幻片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed History": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑历史片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Horror": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑恐怖片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Kids": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑少儿内容"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Music": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑音乐片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Mystery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑悬疑片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Reality": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑真人秀"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Romance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑爱情片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Sci-Fi": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑科幻片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Thrillers": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑惊悚片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed War": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑战争片"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Westerns": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑西部片"
+          }
+        }
+      }
+    },
+    "Classic Action": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典动作片"
+          }
+        }
+      }
+    },
+    "Classic Adventure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典冒险片"
+          }
+        }
+      }
+    },
+    "Classic Animation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典动画"
+          }
+        }
+      }
+    },
+    "Classic Comedy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典喜剧"
+          }
+        }
+      }
+    },
+    "Classic Crime": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典犯罪片"
+          }
+        }
+      }
+    },
+    "Classic Documentaries": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典纪录片"
+          }
+        }
+      }
+    },
+    "Classic Drama": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典剧情片"
+          }
+        }
+      }
+    },
+    "Classic Family": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典家庭片"
+          }
+        }
+      }
+    },
+    "Classic Fantasy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典奇幻片"
+          }
+        }
+      }
+    },
+    "Classic History": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典历史片"
+          }
+        }
+      }
+    },
+    "Classic Horror": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典恐怖片"
+          }
+        }
+      }
+    },
+    "Classic Kids": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典少儿内容"
+          }
+        }
+      }
+    },
+    "Classic Music": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典音乐片"
+          }
+        }
+      }
+    },
+    "Classic Mystery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典悬疑片"
+          }
+        }
+      }
+    },
+    "Classic Reality": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典真人秀"
+          }
+        }
+      }
+    },
+    "Classic Romance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典爱情片"
+          }
+        }
+      }
+    },
+    "Classic Sci-Fi": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典科幻片"
+          }
+        }
+      }
+    },
+    "Classic Thrillers": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典惊悚片"
+          }
+        }
+      }
+    },
+    "Classic War": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典战争片"
+          }
+        }
+      }
+    },
+    "Classic Westerns": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典西部片"
+          }
+        }
+      }
+    },
+    "Action Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动作剧集"
+          }
+        }
+      }
+    },
+    "Adventure Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "冒险剧集"
+          }
+        }
+      }
+    },
+    "Animation Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动画剧集"
+          }
+        }
+      }
+    },
+    "Comedy Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜剧剧集"
+          }
+        }
+      }
+    },
+    "Crime Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "犯罪剧集"
+          }
+        }
+      }
+    },
+    "Documentaries Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "纪录片"
+          }
+        }
+      }
+    },
+    "Drama Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剧情剧集"
+          }
+        }
+      }
+    },
+    "Family Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "家庭剧集"
+          }
+        }
+      }
+    },
+    "Fantasy Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "奇幻剧集"
+          }
+        }
+      }
+    },
+    "History Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "历史剧集"
+          }
+        }
+      }
+    },
+    "Horror Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恐怖剧集"
+          }
+        }
+      }
+    },
+    "Kids Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "少儿剧集"
+          }
+        }
+      }
+    },
+    "Music Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音乐剧集"
+          }
+        }
+      }
+    },
+    "Mystery Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "悬疑剧集"
+          }
+        }
+      }
+    },
+    "Reality Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真人秀"
+          }
+        }
+      }
+    },
+    "Romance Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "爱情剧集"
+          }
+        }
+      }
+    },
+    "Sci-Fi Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "科幻剧集"
+          }
+        }
+      }
+    },
+    "Thrillers Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "惊悚剧集"
+          }
+        }
+      }
+    },
+    "War Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "战争剧集"
+          }
+        }
+      }
+    },
+    "Westerns Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西部剧集"
+          }
+        }
+      }
+    },
+    "Action Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动作电影"
+          }
+        }
+      }
+    },
+    "Adventure Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "冒险电影"
+          }
+        }
+      }
+    },
+    "Animation Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动画电影"
+          }
+        }
+      }
+    },
+    "Comedy Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜剧电影"
+          }
+        }
+      }
+    },
+    "Crime Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "犯罪电影"
+          }
+        }
+      }
+    },
+    "Documentaries Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "纪录片"
+          }
+        }
+      }
+    },
+    "Drama Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剧情电影"
+          }
+        }
+      }
+    },
+    "Family Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "家庭电影"
+          }
+        }
+      }
+    },
+    "Fantasy Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "奇幻电影"
+          }
+        }
+      }
+    },
+    "History Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "历史电影"
+          }
+        }
+      }
+    },
+    "Kids Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "少儿电影"
+          }
+        }
+      }
+    },
+    "Music Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音乐电影"
+          }
+        }
+      }
+    },
+    "Mystery Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "悬疑电影"
+          }
+        }
+      }
+    },
+    "Reality Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真人秀"
+          }
+        }
+      }
+    },
+    "Romance Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "爱情电影"
+          }
+        }
+      }
+    },
+    "Sci-Fi Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "科幻电影"
+          }
+        }
+      }
+    },
+    "Thrillers Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "惊悚电影"
+          }
+        }
+      }
+    },
+    "War Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "战争电影"
+          }
+        }
+      }
+    },
+    "Westerns Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西部电影"
+          }
+        }
+      }
+    },
+    "Premieres": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "首播"
+          }
+        }
+      }
+    },
+    "Premieres Tomorrow": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明天首播"
+          }
+        }
+      }
+    },
+    "Coming Tomorrow": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明天上映"
+          }
+        }
+      }
+    },
+    "Upload Subtitles": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上传字幕"
+          }
+        }
+      }
+    },
+    "Simplified Chinese": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "简体中文"
+          }
+        }
+      }
+    },
+    "Chinese subtitles": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文字幕"
+          }
+        }
+      }
     }
   },
   "version": "1.0"
