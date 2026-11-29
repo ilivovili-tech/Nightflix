@@ -547,7 +547,8 @@ struct WebView: UIViewRepresentable {
                 return
             }
 
-            updateState(isLoading: false, errorMessage: error.localizedDescription)
+            // Avoid leaking the device's system-language error text into the Chinese UI.
+            updateState(isLoading: false, errorMessage: "视频加载失败，请检查网络连接后重试。")
         }
 
         private func updateState(isLoading newIsLoading: Bool? = nil, errorMessage newErrorMessage: String? = nil) {
