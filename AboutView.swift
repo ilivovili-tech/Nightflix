@@ -253,6 +253,7 @@ struct SettingsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
                     hapticsSection
+                    subtitlePreferenceSection
                     accentColorSection
                     apiKeyLink
                     updatesSection
@@ -301,6 +302,38 @@ struct SettingsView: View {
                 .tint(NightFlixStyle.accentColor)
         }
         .padding(16)
+        .background(NightFlixStyle.cardColor, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .overlay {
+            RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .stroke(NightFlixStyle.borderColor, lineWidth: 1)
+        }
+    }
+
+    private var subtitlePreferenceSection: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Subtitle Preferences")
+                .font(.headline)
+                .foregroundStyle(NightFlixStyle.primaryTextColor)
+
+            HStack(spacing: 10) {
+                Image(systemName: "captions.bubble.fill")
+                    .font(.title3)
+                    .foregroundStyle(NightFlixStyle.accentColor)
+
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Simplified Chinese (automatic)")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(NightFlixStyle.primaryTextColor)
+
+                    Text("When available, Simplified Chinese subtitles are selected automatically. If unavailable, the provider's available subtitles are left unchanged.")
+                        .font(.footnote)
+                        .foregroundStyle(NightFlixStyle.textColor(darkOpacity: 0.58))
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
         .background(NightFlixStyle.cardColor, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
         .overlay {
             RoundedRectangle(cornerRadius: 16, style: .continuous)
