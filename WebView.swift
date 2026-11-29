@@ -380,24 +380,30 @@ struct WebView: UIViewRepresentable {
         if (window.__nightflixChineseSubtitlePreferenceInstalled) { return; }
         window.__nightflixChineseSubtitlePreferenceInstalled = true;
 
-        function isSimplifiedChinese(track) {
+        function chineseTrackScore(track) {
             var language = String(track.language || "").toLowerCase().replace(/_/g, "-");
             var label = String(track.label || "").toLowerCase();
-            return language === "zh" || language === "zh-cn" ||
-                language === "zh-hans" || language === "zh-sg" ||
-                /简体中文|简体|中文|chinese.*simplified|simplified.*chinese/.test(label);
+            if (language === "zh-hans" || language === "zh-cn" || language === "zh-sg" ||
+                /简体中文|简体|chinese.*simplified|simplified.*chinese/.test(label)) { return 3; }
+            if (language === "zh" || /中文|chinese/.test(label)) { return 1; }
+            return 0;
         }
 
         function selectChineseTracks(video) {
             if (!video || !video.textTracks) { return; }
             var tracks = video.textTracks;
-            var chinese = [];
+            var selected = null;
+            var bestScore = 0;
             for (var i = 0; i < tracks.length; i++) {
-                if (isSimplifiedChinese(tracks[i])) { chinese.push(tracks[i]); }
+                var score = chineseTrackScore(tracks[i]);
+                if (score > bestScore) {
+                    bestScore = score;
+                    selected = tracks[i];
+                }
             }
-            if (chinese.length === 0) { return; }
+            if (!selected) { return; }
             for (var j = 0; j < tracks.length; j++) {
-                tracks[j].mode = chinese.indexOf(tracks[j]) !== -1 ? "showing" : "disabled";
+                tracks[j].mode = tracks[j] === selected ? "showing" : "disabled";
             }
         }
 
@@ -411,7 +417,9 @@ struct WebView: UIViewRepresentable {
                 }
                 video.__nightflixSubtitlePreferenceInstalled = true;
                 video.addEventListener("loadedmetadata", function () { selectChineseTracks(this); });
-                video.addEventListener("addtrack", function () { selectChineseTracks(this); });
+                if (video.textTracks && video.textTracks.addEventListener) {
+                    video.textTracks.addEventListener("addtrack", function () { selectChineseTracks(video); });
+                }
                 selectChineseTracks(video);
             }
         }
