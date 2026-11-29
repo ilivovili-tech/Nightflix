@@ -3500,6 +3500,16 @@
           }
         }
       }
+    },
+    "Season \\(seasonNumber)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 \\(seasonNumber) 季"
+          }
+        }
+      }
     }
   },
   "version": "1.0"
