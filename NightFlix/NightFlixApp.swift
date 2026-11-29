@@ -16,6 +16,8 @@ struct NightFlixApp: App {
         WindowGroup {
             ContentView()
                 .environmentObject(settings)
+                // Keep every SwiftUI screen and system-provided control in Simplified Chinese.
+                .environment(\.locale, Locale(identifier: "zh-Hans"))
                 .environment(\.nightflixAccent, settings.accentColor)
                 .tint(settings.accentColor)
                 .preferredColorScheme(.dark)
