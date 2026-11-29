@@ -383,7 +383,7 @@ struct WebView: UIViewRepresentable {
         function chineseTrackScore(track) {
             var language = String(track.language || "").toLowerCase().replace(/_/g, "-");
             var label = String(track.label || "").toLowerCase();
-            if (language === "zh-hans" || language === "zh-cn" || language === "zh-sg" ||
+            if (/^zh-(?:hans(?:-|$)|cn$|sg$)/.test(language) ||
                 /简体中文|简体|chinese.*simplified|simplified.*chinese/.test(label)) { return 3; }
             if (language === "zh" || /中文|chinese/.test(label)) { return 1; }
             return 0;
@@ -410,7 +410,8 @@ struct WebView: UIViewRepresentable {
         function scan() {
             var videos = document.getElementsByTagName("video");
             for (var i = 0; i < videos.length; i++) {
-                var video = videos[i];
+                // Use a block-scoped reference so each addtrack listener watches its own video.
+                let video = videos[i];
                 if (video.__nightflixSubtitlePreferenceInstalled) {
                     selectChineseTracks(video);
                     continue;
