@@ -370,66 +370,144 @@ struct WebView: UIViewRepresentable {
     })();
     """
 
-    /// Selects an available Simplified Chinese HTML5 subtitle track without
-    /// disabling the provider's subtitles when no Chinese track exists. This works
-    /// for same-origin HTML5 tracks; cross-origin/custom-rendered tracks are controlled
-    /// by the streaming provider and cannot be changed from the containing web view.
+    /// Selects the best available subtitle track using normalized BCP-47 language
+    /// tags and common provider label aliases. Chinese is preferred for this app,
+    /// but other standard subtitle languages remain selectable and are never
+    /// forcibly replaced when no preferred track is available.
     private static let simplifiedChineseSubtitleScript = """
     (function () {
         "use strict";
-        if (window.__nightflixChineseSubtitlePreferenceInstalled) { return; }
-        window.__nightflixChineseSubtitlePreferenceInstalled = true;
+        if (window.__nightflixSubtitleSelectorInstalled) { return; }
+        window.__nightflixSubtitleSelectorInstalled = true;
 
-        function chineseTrackScore(track) {
-            var language = String(track.language || "").toLowerCase().replace(/_/g, "-");
-            var label = String(track.label || "").toLowerCase();
-            if (/^zh-(?:hans(?:-|$)|cn$|sg$)/.test(language) ||
-                /简体中文|简体|chinese.*simplified|simplified.*chinese/.test(label)) { return 3; }
-            if (language === "zh" || /中文|chinese/.test(label)) { return 1; }
+        var aliases = {
+            en: ["en", "eng", "english", "英文"],
+            ja: ["ja", "jpn", "japanese", "日本語", "日语"],
+            ko: ["ko", "kor", "korean", "한국어", "韩语"],
+            fr: ["fr", "fra", "fre", "french", "法语"],
+            de: ["de", "deu", "ger", "german", "德语"],
+            es: ["es", "spa", "spanish", "西班牙语"],
+            pt: ["pt", "por", "portuguese", "葡萄牙语"],
+            ru: ["ru", "rus", "russian", "俄语"],
+            it: ["it", "ita", "italian", "意大利语"],
+            ar: ["ar", "ara", "arabic", "阿拉伯语"]
+        };
+
+        function normalize(value) {
+            return String(value || "").toLowerCase().trim()
+                .replace(/_/g, "-").replace(/\s+/g, " ");
+        }
+
+        function hasCode(value, code) {
+            return value === code || value.indexOf(code + "-") === 0 ||
+                value.indexOf(" " + code + " ") !== -1 ||
+                value.indexOf("(" + code + ")") !== -1;
+        }
+
+        function languageScore(track) {
+            var lang = normalize(track.language || track.srclang || "");
+            var label = normalize(track.label || "");
+            var combined = lang + " " + label;
+
+            if (/(^|[\s(])zh-(hans|cn|sg)(-[a-z0-9]+)?($|[\s)])/i.test(combined) ||
+                /(^|[\s(])(zh-chs|chs)(-[a-z0-9]+)?($|[\s)])/i.test(combined) ||
+                /简体中文|简体|chinese\s*\(simplified\)|simplified\s*chinese/.test(combined)) return 100;
+
+            if (/(^|[\s(])zh-(hant|tw|hk|mo|cht)(-[a-z0-9]+)?($|[\s)])/i.test(combined) ||
+                /繁體中文|繁体中文|繁體|繁体|chinese\s*\(traditional\)|traditional\s*chinese/.test(combined)) return 90;
+
+            if (/^(zh|zho|chi|cmn)(-|$)/.test(lang) || /中文|chinese/.test(combined)) return 80;
+
+            var priorities = ["en", "ja", "ko", "fr", "de", "es", "pt", "ru", "it", "ar"];
+            for (var i = 0; i < priorities.length; i++) {
+                var terms = aliases[priorities[i]];
+                for (var j = 0; j < terms.length; j++) {
+                    if (lang === terms[j] || lang.indexOf(terms[j] + "-") === 0 ||
+                        label.indexOf(terms[j]) !== -1) return 60 - i;
+                }
+            }
             return 0;
         }
 
-        function selectChineseTracks(video) {
-            if (!video || !video.textTracks) { return; }
-            var tracks = video.textTracks;
-            var selected = null;
-            var bestScore = 0;
+        function chooseTrack(video) {
+            if (!video || !video.textTracks || !video.textTracks.length) return;
+            var tracks = video.textTracks, best = null, bestScore = 0;
             for (var i = 0; i < tracks.length; i++) {
-                var score = chineseTrackScore(tracks[i]);
-                if (score > bestScore) {
-                    bestScore = score;
-                    selected = tracks[i];
-                }
+                var track = tracks[i], score = languageScore(track);
+                var kind = normalize(track.kind);
+                if (kind === "metadata" || kind === "descriptions") score = 0;
+                else if (kind === "subtitles" || kind === "captions") score += 2;
+                if (score > bestScore) { bestScore = score; best = track; }
             }
-            if (!selected) { return; }
-            for (var j = 0; j < tracks.length; j++) {
-                tracks[j].mode = tracks[j] === selected ? "showing" : "disabled";
+            // No match: preserve the provider's current/default choice.
+            if (!best) return;
+            try {
+                for (var j = 0; j < tracks.length; j++) {
+                    if (tracks[j] === best) {
+                        if (best.mode !== "showing") best.mode = "showing";
+                    } else if (tracks[j].mode === "showing") {
+                        tracks[j].mode = "disabled";
+                    }
+                }
+            } catch (e) {}
+        }
+
+        function watchVideo(video) {
+            if (!video || video.__nightflixSubtitleWatcher) return;
+            video.__nightflixSubtitleWatcher = true;
+            video.addEventListener("loadedmetadata", function () { chooseTrack(video); });
+            video.addEventListener("canplay", function () { chooseTrack(video); });
+            video.addEventListener("loadstart", function () {
+                setTimeout(function () { chooseTrack(video); }, 250);
+            });
+            if (video.textTracks && video.textTracks.addEventListener) {
+                video.textTracks.addEventListener("addtrack", function () {
+                    setTimeout(function () { chooseTrack(video); }, 0);
+                    setTimeout(function () { chooseTrack(video); }, 400);
+                });
+                video.textTracks.addEventListener("change", function () {
+                    setTimeout(function () { chooseTrack(video); }, 0);
+                });
             }
         }
 
         function scan() {
             var videos = document.getElementsByTagName("video");
             for (var i = 0; i < videos.length; i++) {
-                // Use a block-scoped reference so each addtrack listener watches its own video.
-                let video = videos[i];
-                if (video.__nightflixSubtitlePreferenceInstalled) {
-                    selectChineseTracks(video);
-                    continue;
-                }
-                video.__nightflixSubtitlePreferenceInstalled = true;
-                video.addEventListener("loadedmetadata", function () { selectChineseTracks(this); });
-                if (video.textTracks && video.textTracks.addEventListener) {
-                    video.textTracks.addEventListener("addtrack", function () { selectChineseTracks(video); });
-                }
-                selectChineseTracks(video);
+                watchVideo(videos[i]);
+                chooseTrack(videos[i]);
+            }
+            var elements = document.querySelectorAll("video track");
+            for (var j = 0; j < elements.length; j++) {
+                var element = elements[j];
+                if (element.__nightflixTrackWatcher) continue;
+                element.__nightflixTrackWatcher = true;
+                element.addEventListener("load", function () {
+                    if (this.parentElement) chooseTrack(this.parentElement);
+                });
+                element.addEventListener("error", function () {
+                    if (this.parentElement) chooseTrack(this.parentElement);
+                });
             }
         }
 
-        scan();
-        if (window.MutationObserver && document.documentElement) {
-            new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+        function delayedScan() {
+            scan();
+            setTimeout(scan, 150);
+            setTimeout(scan, 600);
+            setTimeout(scan, 1500);
+            setTimeout(scan, 3000);
         }
-        document.addEventListener("loadedmetadata", scan, true);
+
+        delayedScan();
+        document.addEventListener("DOMContentLoaded", delayedScan, true);
+        document.addEventListener("loadedmetadata", delayedScan, true);
+        if (window.MutationObserver && document.documentElement) {
+            new MutationObserver(delayedScan).observe(document.documentElement, {
+                childList: true, subtree: true, attributes: true,
+                attributeFilter: ["srclang", "label", "default"]
+            });
+        }
     })();
     """
 
