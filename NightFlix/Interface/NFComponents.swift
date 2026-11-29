@@ -100,7 +100,7 @@ struct NFPosterArtwork: View {
             }
             .overlay(alignment: .bottom) {
                 if let label = badges.compactMap(\.label).first {
-                    Text(label)
+                    Text(LocalizedStringKey(label))
                         .font(.system(size: 9.5, weight: .bold))
                         .foregroundStyle(.white)
                         .lineLimit(1)
@@ -399,7 +399,7 @@ struct NFRowHeader: View {
     let title: String
 
     var body: some View {
-        Text(title)
+        Text(LocalizedStringKey(title))
             .font(.system(size: 18, weight: .bold))
             .foregroundStyle(.white)
             .lineLimit(1)
@@ -427,7 +427,7 @@ struct NFChip: View {
                         .font(.system(size: 12, weight: .bold))
                 }
 
-                Text(title)
+                Text(LocalizedStringKey(title))
                     .font(.system(size: 14, weight: .medium))
                     .lineLimit(1)
 
@@ -533,7 +533,7 @@ struct NFPickerOverlay: View {
                                 request.onSelect(option.id)
                                 close()
                             } label: {
-                                Text(option.title)
+                                Text(LocalizedStringKey(option.title))
                                     .font(.system(size: option.id == request.selectedID ? 21 : 18,
                                                   weight: option.id == request.selectedID ? .bold : .medium))
                                     .foregroundStyle(option.id == request.selectedID ? Color.white : NF.textSecondary)
