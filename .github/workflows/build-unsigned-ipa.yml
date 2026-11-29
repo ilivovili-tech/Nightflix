@@ -1,0 +1,57 @@
+name: Build Nightflix Unsigned IPA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/build-unsigned-ipa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    name: Archive unsigned iOS app
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate Chinese localization
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("NightFlix/Localizable.xcstrings").read_text(encoding="utf-8"))
+          entries = data.get("strings", {})
+          assert entries and all("zh-Hans" in item.get("localizations", {}) for item in entries.values())
+          print(f"OK: {len(entries)} Simplified Chinese strings")
+          PY
+
+      - name: Archive for iOS
+        run: |
+          xcodebuild \
+            -project NightFlix.xcodeproj \
+            -scheme NightFlix \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/Nightflix.xcarchive \
+            CODE_SIGNING_ALLOWED=NO \
+            archive
+
+      - name: Package unsigned IPA
+        run: |
+          mkdir -p build/Payload
+          cp -R build/Nightflix.xcarchive/Products/Applications/NightFlix.app build/Payload/
+          cd build
+          /usr/bin/ditto -c -k --sequesterRsrc --keepParent Payload Nightflix-unsigned.ipa
+          test -s Nightflix-unsigned.ipa
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Nightflix-unsigned-IPA
+          path: build/Nightflix-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 7
