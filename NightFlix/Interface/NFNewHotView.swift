@@ -137,7 +137,7 @@ struct NFNewHotView: View {
                             HStack(spacing: 6) {
                                 Image(systemName: section.systemImage)
                                     .font(.system(size: 13, weight: .semibold))
-                                Text(section.title)
+                                Text(LocalizedStringKey(section.title))
                                     .font(.system(size: 14, weight: .semibold))
                             }
                             .foregroundStyle(activeSection == section ? Color.black : Color.white)
@@ -220,7 +220,7 @@ struct NFNewHotView: View {
             Image(systemName: section.systemImage)
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundStyle(.white)
-            Text(section.title)
+            Text(LocalizedStringKey(section.title))
                 .font(.system(size: 20, weight: .bold))
                 .foregroundStyle(.white)
         }
