@@ -418,7 +418,7 @@ enum NFCatalogService {
         try await service.fetchObject(
             NFImagesPayload.self,
             path: "/3/\(type.tmdbPath)/\(id)/images",
-            queryItems: [URLQueryItem(name: "include_image_language", value: "en,null")]
+            queryItems: [URLQueryItem(name: "include_image_language", value: "zh,en,null")]
         )
     }
 
@@ -432,8 +432,8 @@ enum NFCatalogService {
             path: "/3/\(type.tmdbPath)/\(id)",
             queryItems: [
                 URLQueryItem(name: "append_to_response", value: appended),
-                URLQueryItem(name: "include_image_language", value: "en,null"),
-                URLQueryItem(name: "include_video_language", value: "en,null")
+                URLQueryItem(name: "include_image_language", value: "zh,en,null"),
+                URLQueryItem(name: "include_video_language", value: "zh,en,null")
             ]
         )
     }
@@ -484,7 +484,7 @@ struct NFArtwork: Equatable {
                 .max { ($0.voteAverage ?? 0) < ($1.voteAverage ?? 0) }
         }
 
-        let logo = best(images.logos) { $0 == "en" } ?? best(images.logos) { $0 == nil }
+        let logo = best(images.logos) { $0 == "zh" } ?? best(images.logos) { $0 == "en" } ?? best(images.logos) { $0 == nil }
         self.init(
             logoPath: logo?.filePath,
             logoAspectRatio: logo?.aspectRatio,
