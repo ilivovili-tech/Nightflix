@@ -239,7 +239,7 @@ struct WebView: UIViewRepresentable {
             return nativeToString.call(originals.get(this) || this);
         }, nativeToString);
     })();
-    """#
+    """##
 
     /// Forwards the player's `postMessage` traffic to native code. VidFast posts
     /// `PLAYER_EVENT` envelopes and a `status` object; Videasy-style providers post
@@ -374,7 +374,7 @@ struct WebView: UIViewRepresentable {
     /// tags and common provider label aliases. Chinese is preferred for this app,
     /// but other standard subtitle languages remain selectable and are never
     /// forcibly replaced when no preferred track is available.
-    private static let simplifiedChineseSubtitleScript = """
+    private static let simplifiedChineseSubtitleScript = #"""
     (function () {
         "use strict";
         if (window.__nightflixSubtitleSelectorInstalled) { return; }
