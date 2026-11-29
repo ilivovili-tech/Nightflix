@@ -431,17 +431,25 @@ struct WebView: UIViewRepresentable {
 
         function chooseTrack(video) {
             if (!video || !video.textTracks || !video.textTracks.length) return;
+            // Respect a viewer's manual subtitle choice. The auto-selector runs again
+            // only when a provider adds a genuinely new set of tracks.
+            if (video.__nightflixManualSubtitleChoice) return;
             var tracks = video.textTracks, best = null, bestScore = 0;
+            var signatureParts = [];
             for (var i = 0; i < tracks.length; i++) {
                 var track = tracks[i], score = languageScore(track);
                 var kind = normalize(track.kind);
+                signatureParts.push(normalize(track.language || track.srclang) + "|" + normalize(track.label) + "|" + kind);
                 if (kind === "metadata" || kind === "descriptions") score = 0;
                 else if (kind === "subtitles" || kind === "captions") score += 2;
                 if (score > bestScore) { bestScore = score; best = track; }
             }
             // No match: preserve the provider's current/default choice.
             if (!best) return;
+            var signature = signatureParts.join(";");
+            if (video.__nightflixAutoSubtitleSignature === signature) return;
             try {
+                video.__nightflixApplyingSubtitleChoice = true;
                 for (var j = 0; j < tracks.length; j++) {
                     if (tracks[j] === best) {
                         if (best.mode !== "showing") best.mode = "showing";
@@ -449,7 +457,11 @@ struct WebView: UIViewRepresentable {
                         tracks[j].mode = "disabled";
                     }
                 }
-            } catch (e) {}
+                video.__nightflixAutoSubtitleSignature = signature;
+            } catch (e) {
+            } finally {
+                video.__nightflixApplyingSubtitleChoice = false;
+            }
         }
 
         function watchVideo(video) {
@@ -466,7 +478,10 @@ struct WebView: UIViewRepresentable {
                     setTimeout(function () { chooseTrack(video); }, 400);
                 });
                 video.textTracks.addEventListener("change", function () {
-                    setTimeout(function () { chooseTrack(video); }, 0);
+                    // A change not initiated by this script is a viewer/provider choice.
+                    if (!video.__nightflixApplyingSubtitleChoice) {
+                        video.__nightflixManualSubtitleChoice = true;
+                    }
                 });
             }
         }
