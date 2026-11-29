@@ -757,7 +757,7 @@ struct NFTitlePage: View {
                             .lineLimit(2)
                             .multilineTextAlignment(.leading)
 
-                        Text(video.type)
+                        Text(LocalizedStringKey(video.type))
                             .font(.system(size: 12))
                             .foregroundStyle(NF.textTertiary)
                     }
