@@ -76,6 +76,8 @@ struct NFRootView: View {
         }
         .environment(app)
         .environmentObject(myList)
+        // Keep the complete interface, including system date formatting, in Simplified Chinese.
+        .environment(\.locale, Locale(identifier: "zh-Hans"))
         .ignoresSafeArea(.keyboard, edges: .bottom)
         .preferredColorScheme(.dark)
         .onAppear {
