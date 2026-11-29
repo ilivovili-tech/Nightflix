@@ -1,0 +1,69 @@
+name: Validate Nightflix iOS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "NightFlix/**"
+      - "NightFlix.xcodeproj/**"
+      - ".github/workflows/validate-ios.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build iOS Simulator
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate string catalog
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("NightFlix/Localizable.xcstrings")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          assert data.get("sourceLanguage") == "en"
+          strings = data.get("strings", {})
+          assert strings, "String catalog is empty"
+          missing = [
+              key for key, entry in strings.items()
+              if "zh-Hans" not in entry.get("localizations", {})
+          ]
+          if missing:
+              raise SystemExit("Missing zh-Hans translations: " + ", ".join(missing))
+          print(f"Validated {len(strings)} Simplified Chinese translations.")
+          PY
+
+      - name: Show Xcode version and schemes
+        run: |
+          xcodebuild -version
+          xcodebuild -list -project NightFlix.xcodeproj
+
+      - name: Build for iOS Simulator
+        run: |
+          xcodebuild \
+            -project NightFlix.xcodeproj \
+            -scheme NightFlix \
+            -configuration Release \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Upload simulator app
+        uses: actions/upload-artifact@v4
+        with:
+          name: Nightflix-iOS-Simulator
+          path: build/DerivedData/Build/Products/Release-iphonesimulator/NightFlix.app
+          if-no-files-found: error
+          retention-days: 7
