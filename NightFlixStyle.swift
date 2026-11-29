@@ -430,6 +430,14 @@ enum StreamingProviderURLBuilder {
         // resumes) and suppress any such repeats in the WebView — see
         // `WebView.resumeLoopGuardScript`.
         var queryItems = (components.queryItems ?? []) + playbackQueryItems(isSeries: isSeries)
+
+        // VidFast documents the sub parameter as its default subtitle selector.
+        // Request Chinese by default while leaving custom streaming providers untouched.
+        if let host = components.host?.lowercased(),
+           host.contains("vidfast.") {
+            queryItems.append(URLQueryItem(name: "sub", value: "zh"))
+        }
+
         if let progressSeconds, progressSeconds > 0 {
             queryItems.append(URLQueryItem(name: "startAt", value: String(progressSeconds)))
         }
