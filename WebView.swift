@@ -239,7 +239,7 @@ struct WebView: UIViewRepresentable {
             return nativeToString.call(originals.get(this) || this);
         }, nativeToString);
     })();
-    """##
+    """#
 
     /// Forwards the player's `postMessage` traffic to native code. VidFast posts
     /// `PLAYER_EVENT` envelopes and a `status` object; Videasy-style providers post
@@ -509,7 +509,7 @@ struct WebView: UIViewRepresentable {
             });
         }
     })();
-    """
+    """#
 
     /// Breaks the WKWebView → configuration → userContentController → handler retain
     /// cycle by holding the real handler weakly.
