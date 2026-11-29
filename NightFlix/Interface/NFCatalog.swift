@@ -347,7 +347,7 @@ struct NFEpisodePayload: Decodable, Hashable, Identifiable {
 
     var displayName: String {
         if let name, !name.isEmpty { return name }
-        return "Episode \(episodeNumber)"
+        return String(localized: "Episode \(episodeNumber)")
     }
 
     /// Whether the episode has aired (unaired episodes can't be streamed yet).
