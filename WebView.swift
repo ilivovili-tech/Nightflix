@@ -53,6 +53,15 @@ struct WebView: UIViewRepresentable {
                 forMainFrameOnly: true
             )
         )
+        // Prefer Simplified Chinese subtitles whenever the provider exposes standard
+        // HTML5 text tracks. Cross-origin/custom subtitle renderers remain provider-controlled.
+        contentController.addUserScript(
+            WKUserScript(
+                source: Self.simplifiedChineseSubtitleScript,
+                injectionTime: .atDocumentEnd,
+                forMainFrameOnly: false
+            )
+        )
 
         let webView = WKWebView(frame: .zero, configuration: configuration)
         webView.navigationDelegate = context.coordinator
@@ -361,6 +370,60 @@ struct WebView: UIViewRepresentable {
     })();
     """
 
+    /// Selects an available Simplified Chinese HTML5 subtitle track without
+    /// disabling the provider's subtitles when no Chinese track exists. This works
+    /// for same-origin HTML5 tracks; cross-origin/custom-rendered tracks are controlled
+    /// by the streaming provider and cannot be changed from the containing web view.
+    private static let simplifiedChineseSubtitleScript = """
+    (function () {
+        "use strict";
+        if (window.__nightflixChineseSubtitlePreferenceInstalled) { return; }
+        window.__nightflixChineseSubtitlePreferenceInstalled = true;
+
+        function isSimplifiedChinese(track) {
+            var language = String(track.language || "").toLowerCase().replace(/_/g, "-");
+            var label = String(track.label || "").toLowerCase();
+            return language === "zh" || language === "zh-cn" ||
+                language === "zh-hans" || language === "zh-sg" ||
+                /简体中文|简体|中文|chinese.*simplified|simplified.*chinese/.test(label);
+        }
+
+        function selectChineseTracks(video) {
+            if (!video || !video.textTracks) { return; }
+            var tracks = video.textTracks;
+            var chinese = [];
+            for (var i = 0; i < tracks.length; i++) {
+                if (isSimplifiedChinese(tracks[i])) { chinese.push(tracks[i]); }
+            }
+            if (chinese.length === 0) { return; }
+            for (var j = 0; j < tracks.length; j++) {
+                tracks[j].mode = chinese.indexOf(tracks[j]) !== -1 ? "showing" : "disabled";
+            }
+        }
+
+        function scan() {
+            var videos = document.getElementsByTagName("video");
+            for (var i = 0; i < videos.length; i++) {
+                var video = videos[i];
+                if (video.__nightflixSubtitlePreferenceInstalled) {
+                    selectChineseTracks(video);
+                    continue;
+                }
+                video.__nightflixSubtitlePreferenceInstalled = true;
+                video.addEventListener("loadedmetadata", function () { selectChineseTracks(this); });
+                video.addEventListener("addtrack", function () { selectChineseTracks(this); });
+                selectChineseTracks(video);
+            }
+        }
+
+        scan();
+        if (window.MutationObserver && document.documentElement) {
+            new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+        }
+        document.addEventListener("loadedmetadata", scan, true);
+    })();
+    """
+
     /// Breaks the WKWebView → configuration → userContentController → handler retain
     /// cycle by holding the real handler weakly.
     final class WeakScriptMessageHandler: NSObject, WKScriptMessageHandler {
@@ -416,7 +479,9 @@ struct WebView: UIViewRepresentable {
             requestedReloadToken = reloadToken
             allowedBrandLabel = Self.brandLabel(of: url.host)
             updateState(isLoading: true, errorMessage: nil)
-            webView.load(URLRequest(url: url))
+            var request = URLRequest(url: url)
+            request.setValue("zh-CN,zh-Hans;q=0.9,zh;q=0.8,en;q=0.6", forHTTPHeaderField: "Accept-Language")
+            webView.load(request)
         }
 
         func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) {
