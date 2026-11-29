@@ -3276,7 +3276,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "首播"
+            "value": "即将首播"
           }
         }
       }
@@ -3327,6 +3327,176 @@
           "stringUnit": {
             "state": "translated",
             "value": "中文字幕"
+          }
+        }
+      }
+    },
+    "Episode \\(episodeNumber)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 \\(episodeNumber) 集"
+          }
+        }
+      }
+    },
+    "Play \\(item.displayTitle)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "播放《\\(item.displayTitle)》"
+          }
+        }
+      }
+    },
+    "\\(item.displayTitle), more info": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(item.displayTitle)，更多信息"
+          }
+        }
+      }
+    },
+    "\\(saved) in My List · \\(inProgress) in progress": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我的片单收藏 \\(saved) 部 · 正在观看 \\(inProgress) 部"
+          }
+        }
+      }
+    },
+    "S\\(season):E\\(episode) · \\(name)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 \\(season) 季第 \\(episode) 集 · \\(name)"
+          }
+        }
+      }
+    },
+    "\\(score)% rating": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "评分 \\(score)%"
+          }
+        }
+      }
+    },
+    "#\\(rank.rank) in \\(rank.listName)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(rank.listName) 排名第 \\(rank.rank)"
+          }
+        }
+      }
+    },
+    "\\(episode.episodeNumber). \\(episode.displayName)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 \\(episode.episodeNumber) 集：\\(episode.displayName)"
+          }
+        }
+      }
+    },
+    "\\(verb) \\(formatted(.dateTime.weekday(.wide)))": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(verb)\\(formatted(.dateTime.weekday(.wide)))"
+          }
+        }
+      }
+    },
+    "\\(verb) \\(formatted(.dateTime.month(.wide).day()))": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(verb)\\(formatted(.dateTime.month(.wide).day()))"
+          }
+        }
+      }
+    },
+    "\\(verb) \\(formatted(.dateTime.month(.wide).day().year()))": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(verb)\\(formatted(.dateTime.month(.wide).day().year()))"
+          }
+        }
+      }
+    },
+    "Coming": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即将上映"
+          }
+        }
+      }
+    },
+    "Playback isn't available right now. Please try again in a moment.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂时无法播放，请稍后重试。"
+          }
+        }
+      }
+    },
+    "Add your TMDB Read Access Token in Settings before loading TMDB data.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先在设置中添加 TMDB Read Access Token，再加载 TMDB 数据。"
+          }
+        }
+      }
+    },
+    "The TMDB URL could not be created.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法创建 TMDB 请求地址。"
+          }
+        }
+      }
+    },
+    "TMDB returned an invalid response.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TMDB 返回了无效响应。"
+          }
+        }
+      }
+    },
+    "TMDB returned data the app could not read.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TMDB 返回的数据无法读取。"
           }
         }
       }
