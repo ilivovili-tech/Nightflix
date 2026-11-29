@@ -46,7 +46,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从我的片单中移除"
+            "value": "从我的片单移除"
           }
         }
       }
@@ -256,7 +256,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法加载精选内容。"
+            "value": "无法加载精选影片。"
           }
         }
       }
@@ -266,7 +266,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "重试"
+            "value": "再试一次"
           }
         }
       }
@@ -276,7 +276,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法加载此列表，轻点重试。"
+            "value": "无法加载此栏目，轻点重试。"
           }
         }
       }
@@ -356,7 +356,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "点击影片上的 + 即可将其添加到这里。"
+            "value": "点击影片上的“+”即可将其收藏到这里。"
           }
         }
       }
@@ -366,7 +366,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你评分过的影片"
+            "value": "你评过分的影片"
           }
         }
       }
@@ -436,7 +436,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "主题色、触感反馈与数据"
+            "value": "主题颜色、触感反馈与数据"
           }
         }
       }
@@ -1226,7 +1226,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "加入 Discord"
+            "value": "加入 Discord 社区"
           }
         }
       }
@@ -1307,6 +1307,596 @@
           "stringUnit": {
             "state": "translated",
             "value": "洋红色"
+          }
+        }
+      }
+    },
+    "Trending Now": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在流行"
+          }
+        }
+      }
+    },
+    "Top 10 Series Today": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今日剧集 TOP 10"
+          }
+        }
+      }
+    },
+    "New Releases": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新上映"
+          }
+        }
+      }
+    },
+    "Popular on Nightflix": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nightflix 热门"
+          }
+        }
+      }
+    },
+    "Top 10 Films Today": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今日电影 TOP 10"
+          }
+        }
+      }
+    },
+    "Action & Adventure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动作与冒险"
+          }
+        }
+      }
+    },
+    "Comedies": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜剧"
+          }
+        }
+      }
+    },
+    "Sci-Fi & Fantasy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "科幻与奇幻"
+          }
+        }
+      }
+    },
+    "Crime & Thrillers": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "犯罪与惊悚"
+          }
+        }
+      }
+    },
+    "Animation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动画"
+          }
+        }
+      }
+    },
+    "Horror Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恐怖电影"
+          }
+        }
+      }
+    },
+    "Documentaries": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "纪录片"
+          }
+        }
+      }
+    },
+    "Romantic Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "爱情电影"
+          }
+        }
+      }
+    },
+    "Family Night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "家庭精选"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑佳作"
+          }
+        }
+      }
+    },
+    "Trending Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门剧集"
+          }
+        }
+      }
+    },
+    "Popular Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门剧集"
+          }
+        }
+      }
+    },
+    "Binge-Worthy Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "值得追看的剧集"
+          }
+        }
+      }
+    },
+    "Trending Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门电影"
+          }
+        }
+      }
+    },
+    "Popular Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门电影"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑电影"
+          }
+        }
+      }
+    },
+    "Hidden Gems": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "冷门佳作"
+          }
+        }
+      }
+    },
+    "Classic": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
+          }
+        }
+      }
+    },
+    "Movie": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电影"
+          }
+        }
+      }
+    },
+    "TV Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电视剧"
+          }
+        }
+      }
+    },
+    "Episode": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第\\(episodeNumber)集"
+          }
+        }
+      }
+    },
+    "Update Available": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发现新版本"
+          }
+        }
+      }
+    },
+    "Nightflix v\\(update.latestSemanticVersion) is ready. You are currently on v\\(update.currentSemanticVersion).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nightflix v\\(update.latestSemanticVersion) 已准备就绪，当前版本为 v\\(update.currentSemanticVersion)。"
+          }
+        }
+      }
+    },
+    "Later": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "稍后"
+          }
+        }
+      }
+    },
+    "Yes, Update": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即更新"
+          }
+        }
+      }
+    },
+    "Close update prompt": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭更新提示"
+          }
+        }
+      }
+    },
+    "No matches for “\\(model.trimmedQuery)”": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有找到与“\\(model.trimmedQuery)”相关的内容"
+          }
+        }
+      }
+    },
+    "Resume": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续播放"
+          }
+        }
+      }
+    },
+    "Resume \\(label)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续播放：\\(label)"
+          }
+        }
+      }
+    },
+    "Watch \\(facts.title) on Nightflix": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Nightflix 观看《\\(facts.title)》"
+          }
+        }
+      }
+    },
+    "Watch \\(title) on Nightflix": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Nightflix 观看《\\(title)》"
+          }
+        }
+      }
+    },
+    "Play preview of \\(facts.title)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "播放《\\(facts.title)》预览"
+          }
+        }
+      }
+    },
+    "Episode \\(episode.episodeNumber), \\(episode.displayName)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 \\(episode.episodeNumber) 集，\\(episode.displayName)"
+          }
+        }
+      }
+    },
+    "Play \\(entry.title)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "播放《\\(entry.title)》"
+          }
+        }
+      }
+    },
+    "Resume \\(entry.title)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续播放《\\(entry.title)》"
+          }
+        }
+      }
+    },
+    "Details for \\(entry.title)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "《\\(entry.title)》的详情"
+          }
+        }
+      }
+    },
+    "Number \\(rank), \\(item.displayTitle)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 \\(rank) 名，\\(item.displayTitle)"
+          }
+        }
+      }
+    },
+    "Number \\(rank)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 \\(rank) 名"
+          }
+        }
+      }
+    },
+    "\\(Int((fraction * 100).rounded()))% watched": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已观看 \\(Int((fraction * 100).rounded()))%"
+          }
+        }
+      }
+    },
+    "Remove from Row": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从此栏目移除"
+          }
+        }
+      }
+    },
+    "Allow notifications for Nightflix in Settings to get a reminder when \\(item.displayTitle) comes out.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在设置中允许 Nightflix 发送通知，以便在《\\(item.displayTitle)》上线时提醒你。"
+          }
+        }
+      }
+    },
+    "Version \\(version)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本 \\(version)"
+          }
+        }
+      }
+    },
+    "Watched \\(dateWatched.formatted(date: .abbreviated, time: .shortened))": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "观看于 \\(dateWatched.formatted(date: .abbreviated, time: .shortened))"
+          }
+        }
+      }
+    },
+    "All \\(scope.label)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部\\(scope.label)"
+          }
+        }
+      }
+    },
+    "Because You Watched \\(seed.title)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "因为你看过《\\(seed.title)》"
+          }
+        }
+      }
+    },
+    "Popular \\(category.name)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门\\(category.name)"
+          }
+        }
+      }
+    },
+    "New \\(category.name)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新\\(category.name)"
+          }
+        }
+      }
+    },
+    "Critically Acclaimed \\(category.name)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高口碑\\(category.name)"
+          }
+        }
+      }
+    },
+    "Classic \\(category.name)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典\\(category.name)"
+          }
+        }
+      }
+    },
+    "\\(category.name) Series": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(category.name)剧集"
+          }
+        }
+      }
+    },
+    "\\(category.name) Films": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(category.name)电影"
+          }
+        }
+      }
+    },
+    "\\(verb) Tomorrow": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明天\\(verb)"
+          }
+        }
+      }
+    },
+    "Coming \\(date.formatted(.dateTime.month(.abbreviated).day()))": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将于 \\(date.formatted(.dateTime.month(.abbreviated).day())) 上线"
           }
         }
       }
